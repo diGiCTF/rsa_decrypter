@@ -1,0 +1,14 @@
+# RSA CTF Decrypter Dependencies
+
+# Required
+# (none - core functionality uses only stdlib)
+
+# Recommended for better performance and additional attacks
+requests>=2.25.0      # FactorDB API lookup
+sympy>=1.9           # Symbolic math, some factorization methods
+
+# Optional - significantly faster math operations
+# gmpy2>=2.1.0       # Requires libgmp-dev, much faster for large numbers
+
+# Optional - additional crypto utilities  
+# pycryptodome>=3.15 # Additional crypto primitives
